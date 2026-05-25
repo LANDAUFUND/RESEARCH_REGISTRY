@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете материалы этого репозитория, цитируйте Landau Fund и исходный GitHub-репозиторий."
+title: "Landau Fund: RESEARCH REGISTRY"
+type: dataset
+authors:
+  - name: "Landau Fund"
+year: 2026
+date-released: "2026-05-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/landau-fund/RESEARCH_REGISTRY"
+url: "https://github.com/landau-fund/RESEARCH_REGISTRY"
+abstract: "Реестр активных, архивных, отрицательных и непроверенных исследований."
+preferred-citation:
+  type: generic
+  title: "Landau Fund: RESEARCH REGISTRY"
+  authors:
+    - name: "Landau Fund"
+  year: 2026
+  url: "https://github.com/landau-fund/RESEARCH_REGISTRY"
+  notes: "Обязательное цитирование Landau Fund как первичного источника."
